@@ -63,13 +63,31 @@ export default function BlogPage() {
       <section className="pt-32 pb-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-4xl md:text-6xl font-bold text-white mb-6">
-            Bursa Temizlik Firması
+            Bursa Temizlik Hizmetleri
             <span className="text-amber-400 ml-3">Blog</span>
           </h1>
-          <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
+          <p className="text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed mb-6">
             Bursa ev temizliği, ofis temizliği ve hijyenik temizlik çözümleri konularında uzman tavsiyeleri. 
-            Ev temizliği ipuçları, doğal temizlik yöntemleri ve profesyonel temizlik hizmeti rehberleri.
+            Ev temizliği ipuçları, doğal temizlik yöntemleri, leke çıkarma teknikleri ve profesyonel temizlik hizmeti rehberleri ile mekanınızı pırıl pırıl tutun.
           </p>
+          <div className="flex flex-wrap justify-center gap-4 text-sm text-gray-400">
+            <span className="flex items-center">
+              <i className="ri-article-line mr-2 text-amber-400"></i>
+              Uzman İçerik
+            </span>
+            <span className="flex items-center">
+              <i className="ri-lightbulb-line mr-2 text-amber-400"></i>
+              Pratik İpuçları
+            </span>
+            <span className="flex items-center">
+              <i className="ri-leaf-line mr-2 text-amber-400"></i>
+              Çevre Dostu Yöntemler
+            </span>
+            <span className="flex items-center">
+              <i className="ri-time-line mr-2 text-amber-400"></i>
+              Güncel Rehberler
+            </span>
+          </div>
         </div>
       </section>
 

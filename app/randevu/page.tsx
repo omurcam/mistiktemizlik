@@ -4,6 +4,8 @@ import { useState } from 'react';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import Link from 'next/link';
+import ProcessTimeline from '../../components/ui/ProcessTimeline';
+import { brandProfile } from '../../data/brandProfile';
 
 export default function RandevuPage() {
   const [formData, setFormData] = useState({
@@ -61,8 +63,13 @@ export default function RandevuPage() {
         <div className="max-w-7xl mx-auto px-6">
           {/* Page Header */}
           <div className="text-center mb-12">
-            <h1 className="text-5xl font-bold text-natural-charcoal-800 mb-4">Randevu Al</h1>
-            <p className="text-xl text-natural-charcoal-600">Hızlı ve kolay randevu sistemi ile temizlik hizmetinizi planlayın</p>
+            <h1 className="text-5xl font-bold text-natural-charcoal-800 mb-4">
+              Bursa Temizlik Hizmeti Randevu - Online Rezervasyon
+            </h1>
+            <p className="text-xl text-natural-charcoal-600">
+              Hızlı ve kolay online randevu sistemi ile profesyonel temizlik hizmetinizi planlayın. 
+              Ücretsiz keşif ve şeffaf fiyatlandırma garantisi.
+            </p>
           </div>
 
           <div className="grid lg:grid-cols-2 gap-12">
@@ -269,28 +276,36 @@ export default function RandevuPage() {
                 </div>
               </div>
 
-              {/* Why Choose Online Appointment */}
+              {/* Service Guarantees */}
               <div className="card-natural rounded-3xl p-8 shadow-xl">
-                <h3 className="text-xl font-bold text-natural-charcoal-800 mb-4">Neden Mistik Temizlik?</h3>
-                <ul className="space-y-3 text-natural-charcoal-600">
-                  <li className="flex items-start">
-                    <i className="ri-check-line text-natural-sage-600 mt-1 mr-3"></i>
-                    <span className="text-natural-charcoal-600">7/24 randevu alabilirsiniz</span>
-                  </li>
-                  <li className="flex items-start">
-                    <i className="ri-check-line text-natural-sage-600 mt-1 mr-3"></i>
-                    <span className="text-natural-charcoal-600">Hızlı ve kolay işlem</span>
-                  </li>
-                  <li className="flex items-start">
-                    <i className="ri-check-line text-natural-sage-600 mt-1 mr-3"></i>
-                    <span className="text-natural-charcoal-600">Telefonda bekleme yok</span>
-                  </li>
-                  <li className="flex items-start">
-                    <i className="ri-check-line text-natural-sage-600 mt-1 mr-3"></i>
-                    <span className="text-natural-charcoal-600">Randevu onayı SMS ile</span>
-                  </li>
+                <h3 className="text-xl font-bold text-natural-charcoal-800 mb-4">Hizmet Garantilerimiz</h3>
+                <ul className="space-y-4">
+                  {brandProfile.serviceGuarantees.map((guarantee, index) => (
+                    <li key={index} className="flex items-start">
+                      <span className="text-2xl mr-3">{guarantee.icon}</span>
+                      <div>
+                        <h4 className="font-semibold text-natural-charcoal-800 mb-1">{guarantee.title}</h4>
+                        <p className="text-sm text-natural-charcoal-600">{guarantee.description}</p>
+                      </div>
+                    </li>
+                  ))}
                 </ul>
               </div>
+            </div>
+          </div>
+
+          {/* Process Timeline Section */}
+          <div className="mt-16">
+            <div className="text-center mb-12">
+              <h2 className="text-4xl font-bold text-natural-charcoal-800 mb-4">
+                Temizlik Hizmeti Nasıl İşler?
+              </h2>
+              <p className="text-xl text-natural-charcoal-600 max-w-3xl mx-auto">
+                Randevu aldıktan sonra sizi neler bekliyor?
+              </p>
+            </div>
+            <div className="max-w-4xl mx-auto">
+              <ProcessTimeline steps={brandProfile.processTimeline} theme="light" />
             </div>
           </div>
         </div>

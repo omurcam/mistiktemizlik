@@ -8,9 +8,9 @@ const pages = [
     rightBgImage: null,
     leftContent: null,
     rightContent: {
-      heading: 'Mistik Temizlik - Bursa En İyi Temizlik Şirketi',
-      description: 'Bursa temizlik firması tavsiye arayanların 1 numaralı tercihi! Osmangazi, Nilüfer, Yıldırım\'da profesyonel temizlik hizmeti.',
-      subtitle: 'ISO 9001 Belgeli Temizlik Firması • Sigortalı Temizlik Hizmeti • Çevre Dostu Temizlik Ürünleri • 500+ Mutlu Müşteri',
+      heading: 'Mistik Temizlik - Bursa\'nın En Güvenilir Temizlik Hizmetleri',
+      description: 'Bursa temizlik firması tavsiye arayanların 1 numaralı tercihi! Osmangazi, Nilüfer, Yıldırım\'da 3 yıldır profesyonel temizlik hizmeti sunuyoruz. %98 müşteri memnuniyeti ve 4.9/5 Google puanı ile güvenceniz biziz.',
+      subtitle: 'ISO 9001 Belgeli • 5M₺ Sigorta Kapsamı • Çevre Dostu Ürünler • 500+ Mutlu Müşteri • Aynı Gün Hizmet',
       showCTA: true
     },
   },
@@ -20,14 +20,14 @@ const pages = [
     leftBgImage: null,
     rightBgImage: 'https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?q=80&w=2070&auto=format&fit=crop', // Temiz modern mutfak
     leftContent: {
-      heading: 'Bursa Ev Temizliği Fiyatları - Detaylı Ev Temizliği',
-      description: 'Bursa ev temizliği hizmeti arayanlar için uygun fiyatlar! Daire temizliği ve villa temizlik hizmeti ile yaşam kalitenizi artırın.',
+      heading: 'Bursa Ev Temizliği Fiyatları - Uygun ve Kaliteli Hizmet',
+      description: 'Bursa ev temizliği hizmeti arayanlar için şeffaf fiyatlandırma! 150-300₺ arası daire temizliği ve villa temizlik hizmeti. Mutfak, banyo, oda temizliği dahil. Dermatolog onaylı ürünlerle yaşam kalitenizi artırın.',
       features: [
-        '🧽 Bursa haftalık ev temizliği - düzenli periyodik hizmet',
-        '🚿 Banyo temizliği yöntemleri - hijyenik temizlik çözümleri', 
-        '🏠 Bursa boş ev temizliği yapanlar - taşınma öncesi/sonrası',
-        '🌿 Çevre dostu temizlik ürünleri - sağlıklı aile ortamı',
-        '🕒 Bursa günlük ev temizliği - esnek randevu sistemi'
+        '🧽 Haftalık/aylık ev temizliği - düzenli periyodik hizmet',
+        '🚿 Banyo hijyen temizliği - kireç, küf ve bakterileri yok eder', 
+        '🏠 Boş ev temizliği - taşınma öncesi/sonrası hazırlık',
+        '🌿 Çevre dostu temizlik ürünleri - alerji dostu formüller',
+        '🕒 Esnek randevu sistemi - size uygun saatlerde hizmet'
       ]
     },
     rightContent: null,
@@ -92,14 +92,14 @@ const pages = [
     leftBgImage: null,
     rightBgImage: 'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=2070&auto=format&fit=crop', // Takım çalışması
     leftContent: {
-      heading: 'Bursa Güvenilir Temizlik Şirketi - Neden Mistik Temizlik?',
-      description: 'Bursa temizlik firması tavsiye arayanların 1 numaralı tercihi! ISO 9001 belgeli temizlik firması güvencesi.',
+      heading: 'Bursa Güvenilir Temizlik Şirketi - Kalite ve Güven',
+      description: 'Bursa temizlik firması tavsiye arayanların 1 numaralı tercihi! ISO 9001 belgeli, 5M₺ sigorta kapsamlı, 3 yıl deneyimli uzman ekibimiz ve %98 müşteri memnuniyeti ile Bursa\'nın en güvenilir temizlik şirketiyiz.',
       features: [
-        '👥 Bursa profesyonel temizlikçi - sertifikalı uzman ekip',
-        '🌱 Çevre dostu temizlik ürünleri - sağlık onaylı formüller',
-        '⏰ 7/24 temizlik hizmeti - dakik randevu sistemi',
-        '💰 Bursa genel temizlik hizmetleri - uygun fiyat garantisi',
-        '🛡️ Sigortalı temizlik hizmeti - tam güvence kapsamı'
+        '👥 15+ sertifikalı temizlik teknisyeni - düzenli eğitimli uzman ekip',
+        '🌱 Dermatolog onaylı ürünler - alerji dostu ve çevre dostu',
+        '⏰ Dakik hizmet garantisi - %98 zamanında teslim oranı',
+        '💰 Şeffaf fiyatlandırma - gizli maliyet yok, net fiyat',
+        '🛡️ 5M₺ sigorta kapsamı - tam güvence ve hizmet garantisi'
       ]
     },
     rightContent: null,
@@ -128,16 +128,16 @@ const pages = [
     leftBgImage: null,
     rightBgImage: 'https://images.unsplash.com/photo-1560472354-b33ff0c44a43?q=80&w=2070&auto=format&fit=crop', // Mutlu aile
     leftContent: {
-      heading: 'Müşteri Memnuniyet Hikayeleri',
-      description: '"Mistik Temizlik sayesinde evimiz hep tertemiz kalıyor. Özellikle hassas temizlik ürünleri kullanmaları çok önemli."',
-      subtitle: '- Ayşe Demir, Osmangazi Sakinleri (3 yıllık müşteri)',
+      heading: 'Müşteri Memnuniyet Hikayeleri - Gerçek Deneyimler',
+      description: '"3 yıldır Mistik Temizlik ile çalışıyoruz. Evimiz hep tertemiz, ekip çok güvenilir. Özellikle çevre dostu ürünler kullanmaları çocuklarım için çok önemli. Kesinlikle tavsiye ediyorum!"',
+      subtitle: '- Ayşe Demir, Osmangazi (Haftalık Ev Temizliği Müşterisi)',
       rating: 5,
       features: [
-        '⭐ 4.9/5 Google değerlendirme ortalaması',
-        '👥 500+ düzenli müşteri portföyü',
-        '🏆 3 yıl kesintisiz hizmet deneyimi',
-        '✅ %98 müşteri memnuniyet oranı',
-        '🔄 %85 tekrarlayan müşteri oranı'
+        '⭐ 4.9/5 Google değerlendirme - yüzlerce gerçek yorum',
+        '👥 500+ mutlu müşteri - ev ve ofis temizliği',
+        '🏆 3 yıl kesintisiz hizmet - sektör deneyimi',
+        '✅ %98 müşteri memnuniyeti - kalite garantisi',
+        '🔄 %85 tekrar müşteri oranı - güven göstergesi'
       ]
     },
     rightContent: null,

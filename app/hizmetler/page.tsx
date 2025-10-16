@@ -2,6 +2,9 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
+import ProcessTimeline from '../../components/ui/ProcessTimeline';
+import FAQ from '../../components/ui/FAQ';
+import { brandProfile } from '../../data/brandProfile';
 
 const services = [
   {
@@ -204,10 +207,24 @@ export default function HizmetlerPage() {
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
             Bursa En İyi Temizlik Şirketi - Profesyonel Hizmetlerimiz
           </h1>
-          <p className="text-xl text-white/80 max-w-3xl">
+          <p className="text-xl text-white/80 max-w-3xl mb-6">
             Bursa temizlik firması tavsiye arayanların ilk tercihi! Osmangazi, Nilüfer ve Yıldırım'da 
             3 yıllık deneyimimiz ve 500+ mutlu müşterimizle Bursa genel temizlik hizmetleri sunuyoruz.
           </p>
+          <div className="flex flex-wrap gap-4">
+            <Link href="/randevu" className="inline-flex items-center text-amber-400 hover:text-amber-300 transition-colors">
+              <i className="ri-calendar-check-line mr-2"></i>
+              Online Randevu Al
+            </Link>
+            <Link href="/neden-biz" className="inline-flex items-center text-amber-400 hover:text-amber-300 transition-colors">
+              <i className="ri-shield-check-line mr-2"></i>
+              Neden Bizi Seçmelisiniz?
+            </Link>
+            <Link href="/iletisim" className="inline-flex items-center text-amber-400 hover:text-amber-300 transition-colors">
+              <i className="ri-phone-line mr-2"></i>
+              Bize Ulaşın
+            </Link>
+          </div>
         </div>
 
         {/* Services Grid */}
@@ -357,6 +374,36 @@ export default function HizmetlerPage() {
                 <span className="font-semibold">🚗 Ücretsiz Keşif • 📞 15 Dakikada Adresinizde</span>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* Process Timeline Section */}
+        <section className="py-16 bg-black/20 backdrop-blur-md border-y border-white/10">
+          <div className="max-w-6xl mx-auto px-6">
+            <div className="text-center mb-12">
+              <h2 className="text-4xl font-bold text-white mb-4">
+                Temizlik Hizmeti Nasıl İşler?
+              </h2>
+              <p className="text-xl text-white/80 max-w-3xl mx-auto">
+                5 basit adımda profesyonel temizlik hizmeti alın
+              </p>
+            </div>
+            <ProcessTimeline steps={brandProfile.processTimeline} theme="dark" />
+          </div>
+        </section>
+
+        {/* FAQ Section */}
+        <section className="py-16">
+          <div className="max-w-6xl mx-auto px-6">
+            <div className="text-center mb-12">
+              <h2 className="text-4xl font-bold text-white mb-4">
+                Sıkça Sorulan Sorular
+              </h2>
+              <p className="text-xl text-white/80 max-w-3xl mx-auto">
+                Bursa temizlik hizmetleri hakkında merak ettikleriniz
+              </p>
+            </div>
+            <FAQ faqs={brandProfile.faqs} theme="dark" />
           </div>
         </section>
 

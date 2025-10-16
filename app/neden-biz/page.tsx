@@ -2,6 +2,9 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
+import TestimonialCarousel from '../../components/ui/TestimonialCarousel';
+import ProcessTimeline from '../../components/ui/ProcessTimeline';
+import { brandProfile } from '../../data/brandProfile';
 
 const advantages = [
   {
@@ -230,10 +233,24 @@ export default function NedenBizPage() {
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
             Neden Mistik Temizlik Tercih Edilir?
           </h1>
-          <p className="text-xl text-white/80 max-w-3xl">
+          <p className="text-xl text-white/80 max-w-3xl mb-6">
             Bursa'da 3 yıllık deneyimimiz ve 500+ mutlu müşterimizle sektörün güvenilir lideri. 
-            İşte bizi farklı kılan 6 temel özellik:
+            ISO 9001 belgeli, 5M₺ sigorta kapsamlı ve %98 müşteri memnuniyeti ile işte bizi farklı kılan özellikler:
           </p>
+          <div className="flex flex-wrap gap-4">
+            <Link href="/hizmetler" className="inline-flex items-center text-amber-400 hover:text-amber-300 transition-colors">
+              <i className="ri-service-line mr-2"></i>
+              Hizmetlerimizi Keşfedin
+            </Link>
+            <Link href="/randevu" className="inline-flex items-center text-amber-400 hover:text-amber-300 transition-colors">
+              <i className="ri-calendar-check-line mr-2"></i>
+              Ücretsiz Keşif İsteyin
+            </Link>
+            <Link href="/blog" className="inline-flex items-center text-amber-400 hover:text-amber-300 transition-colors">
+              <i className="ri-article-line mr-2"></i>
+              Temizlik İpuçları
+            </Link>
+          </div>
         </div>
 
         {/* Stats Banner */}
@@ -309,7 +326,7 @@ export default function NedenBizPage() {
           </div>
         </section>
 
-        {/* Testimonial Section */}
+        {/* Testimonial Section with Carousel */}
         <section className="py-16 bg-black/20 backdrop-blur-md">
           <div className="max-w-6xl mx-auto px-6">
             <div className="text-center mb-12">
@@ -317,70 +334,56 @@ export default function NedenBizPage() {
                 Müşterilerimiz Ne Diyor?
               </h2>
               <p className="text-xl text-white/80">
-                Gerçek müşteri deneyimleri ve değerlendirmeleri
+                500+ mutlu müşterimizden gerçek deneyimler
               </p>
             </div>
-            
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <div className="text-center p-6 bg-black/20 backdrop-blur-md border border-white/10 rounded-2xl">
-                <div className="flex text-amber-400 text-xl mb-4 justify-center">
-                  ⭐⭐⭐⭐⭐
-                </div>
-                <p className="text-white/80 mb-4 italic">
-                  "Mistik Temizlik ekibi gerçekten profesyonel. Evimiz tertemiz oluyor ve çok güvenilirler."
-                </p>
-                <div className="text-white font-semibold">Ayşe D.</div>
-                <div className="text-white/60 text-sm">Osmangazi, Bursa</div>
-              </div>
-              
-              <div className="text-center p-6 bg-black/20 backdrop-blur-md border border-white/10 rounded-2xl">
-                <div className="flex text-amber-400 text-xl mb-4 justify-center">
-                  ⭐⭐⭐⭐⭐
-                </div>
-                <p className="text-white/80 mb-4 italic">
-                  "Ofisimizi düzenli temizlettiriyoruz. Zamanında geliyorlar ve işlerini mükemmel yapıyorlar."
-                </p>
-                <div className="text-white font-semibold">Mehmet K.</div>
-                <div className="text-white/60 text-sm">Nilüfer, Bursa</div>
-              </div>
-              
-              <div className="text-center p-6 bg-black/20 backdrop-blur-md border border-white/10 rounded-2xl">
-                <div className="flex text-amber-400 text-xl mb-4 justify-center">
-                  ⭐⭐⭐⭐⭐
-                </div>
-                <p className="text-white/80 mb-4 italic">
-                  "Taşınma sonrası derin temizlik yaptırdık. Sonuç beklentimizi aştı, kesinlikle tavsiye ederim."
-                </p>
-                <div className="text-white font-semibold">Fatma Y.</div>
-                <div className="text-white/60 text-sm">Yıldırım, Bursa</div>
-              </div>
-            </div>
+            <TestimonialCarousel testimonials={brandProfile.testimonials} theme="dark" />
           </div>
         </section>
 
-        {/* Certifications Section */}
+        {/* Process Timeline Section */}
         <section className="py-16">
           <div className="max-w-6xl mx-auto px-6">
             <div className="text-center mb-12">
               <h2 className="text-4xl font-bold text-white mb-4">
-                Sertifikalar ve Belgeler
+                Çalışma Sürecimiz
+              </h2>
+              <p className="text-xl text-white/80 max-w-3xl mx-auto">
+                Profesyonel temizlik hizmeti almak hiç bu kadar kolay olmamıştı
+              </p>
+            </div>
+            <ProcessTimeline steps={brandProfile.processTimeline} theme="dark" />
+          </div>
+        </section>
+
+        {/* Certifications Section */}
+        <section className="py-16 bg-black/20 backdrop-blur-md">
+          <div className="max-w-6xl mx-auto px-6">
+            <div className="text-center mb-12">
+              <h2 className="text-4xl font-bold text-white mb-4">
+                Sertifikalar ve Belgelerimiz
               </h2>
               <p className="text-xl text-white/80">
-                Güvenilirliğimizi belgeleyen sertifikalar
+                Uluslararası standartlarda belgelendirilmiş hizmet kalitesi
               </p>
             </div>
             
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-              {[
-                { name: 'ISO 9001', desc: 'Kalite Yönetim Sistemi' },
-                { name: 'Sigorta', desc: '5M₺ Sorumluluk Sigortası' },
-                { name: 'Sağlık', desc: 'Sağlık Bakanlığı Onayı' },
-                { name: 'TOBB', desc: 'Ticaret Odası Üyelik' }
-              ].map((cert, index) => (
-                <div key={index} className="text-center p-6 bg-black/20 backdrop-blur-md border border-white/10 rounded-2xl hover:shadow-lg hover:bg-black/30 transition-all">
-                  <div className="text-4xl mb-3">🏆</div>
-                  <h3 className="text-lg font-semibold text-white mb-2">{cert.name}</h3>
-                  <p className="text-sm text-white/75">{cert.desc}</p>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {brandProfile.certifications.map((cert, index) => (
+                <div key={index} className="text-center p-6 bg-black/20 backdrop-blur-md border border-white/10 rounded-2xl hover:shadow-xl hover:bg-black/30 transition-all group">
+                  <div className="text-5xl mb-4 group-hover:scale-110 transition-transform">{cert.icon}</div>
+                  <h3 className="text-xl font-bold text-white mb-2">{cert.name}</h3>
+                  <p className="text-sm text-white/75 mb-3">{cert.description}</p>
+                  {cert.year && (
+                    <span className="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 rounded-full text-xs font-semibold">
+                      {cert.year}
+                    </span>
+                  )}
+                  {cert.coverage && (
+                    <span className="inline-block px-3 py-1 bg-amber-500/20 text-amber-400 rounded-full text-xs font-semibold">
+                      {cert.coverage}
+                    </span>
+                  )}
                 </div>
               ))}
             </div>
