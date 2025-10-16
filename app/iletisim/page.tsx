@@ -2,6 +2,8 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
+import FAQ from '../../components/ui/FAQ';
+import { brandProfile } from '../../data/brandProfile';
 
 const contactInfo = [
   {
@@ -209,10 +211,24 @@ export default function IletisimPage() {
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
             Bursa Temizlik Elemanı Arıyorum - İletişim & Randevu
           </h1>
-          <p className="text-xl text-white/80 max-w-3xl">
+          <p className="text-xl text-white/80 max-w-3xl mb-6">
             Bursa profesyonel temizlikçi arayan müşterilerimiz için 7/24 hizmet hattı! 
             Osmangazi, Nilüfer ve Yıldırım temizlik elemanı ihtiyacınız için bizimle iletişime geçin.
           </p>
+          <div className="flex flex-wrap gap-4">
+            <Link href="/randevu" className="inline-flex items-center text-amber-400 hover:text-amber-300 transition-colors">
+              <i className="ri-calendar-check-line mr-2"></i>
+              Online Randevu Formu
+            </Link>
+            <Link href="/hizmetler" className="inline-flex items-center text-amber-400 hover:text-amber-300 transition-colors">
+              <i className="ri-service-line mr-2"></i>
+              Hizmet Detayları
+            </Link>
+            <a href="tel:02241234567" className="inline-flex items-center text-amber-400 hover:text-amber-300 transition-colors">
+              <i className="ri-phone-line mr-2"></i>
+              0224 123 45 67
+            </a>
+          </div>
         </div>
 
         {/* Quick Contact Banner */}
@@ -420,6 +436,21 @@ export default function IletisimPage() {
                 </div>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* FAQ Section */}
+        <section className="py-16">
+          <div className="max-w-6xl mx-auto px-6">
+            <div className="text-center mb-12">
+              <h2 className="text-4xl font-bold text-white mb-4">
+                Sıkça Sorulan Sorular
+              </h2>
+              <p className="text-xl text-white/80 max-w-3xl mx-auto">
+                Bursa temizlik hizmetleri hakkında merak ettikleriniz
+              </p>
+            </div>
+            <FAQ faqs={brandProfile.faqs} theme="dark" />
           </div>
         </section>
 
